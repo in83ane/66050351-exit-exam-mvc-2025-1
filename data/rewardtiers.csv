@@ -1,0 +1,18 @@
+rewardId,projectId,rewardName,minAmount,quota
+R1,10000001,Thank You Email,10,100
+R2,10000001,Smart Garden Sticker,50,50
+R3,10000001,Mini Sensor Kit,200,20
+R4,10000002,Donor Certificate,20,100
+R5,10000002,Library Mug,100,30
+R6,10000003,Solar Keychain,50,200
+R7,10000003,Mini Solar Lamp,150,50
+R8,10000004,Thank You Note,10,100
+R9,10000004,Music Workshop Pass,100,20
+R10,10000005,AI App Beta Access,100,100
+R11,10000005,T-Shirt,300,50
+R12,10000006,Tree Planting Certificate,20,200
+R13,10000006,Name on Tree Plaque,100,50
+R14,10000007,Thank You Letter,50,100
+R15,10000007,Donor Wall Recognition,500,20
+R16,10000008,Free Ticket,100,50
+R17,10000008,Backstage Pass,500,10
